@@ -1,4 +1,35 @@
 - commits:
+    - subject: Deprecate device.start_os_update()
+      hash: 9eef0d79da97d6910559248fa6667680f52b4ae5
+      body: >
+        That function is an earlier synchronous implementation for an OS update.
+
+        Use the asynchronous device.pin_to_os_release() instead.
+
+
+        The update to DOCUMENTATION.md for this PR is just to deprecate
+
+        device.start_os_update(). However, the file includes updates from two
+
+        other sources:
+
+
+        * SDK v17.3.0 added request batching for certain device and application
+          functions, which permits a list of those entities. Documentation was not
+          generated for that update.
+        * Documentation generated from Python 3.10+, which recommends overriding
+        the
+          "|" operator to express Union and Optional types. See PEP 604.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Ken Bannister <kb2ma@runbox.com>
+        signed-off-by: Ken Bannister <kb2ma@runbox.com>
+      author: Ken Bannister
+  version: 17.3.4
+  title: ""
+  date: 2026-12-01T19:02:37.459Z
+- commits:
     - subject: Add a deprecation warning to device.get_all()
       hash: bb46afbd9f7204af1a151e3596bf4fbf9bce2ab1
       body: |
