@@ -13,7 +13,7 @@ class ConfigType(TypedDict):
     deployment: Optional[str]
     deviceUrlsBase: str
     # Deprecated: this will be removed in a future major release.
-    adminUrl: str
+    adminUrl: Optional[str]
     gitServerUrl: str
     ga: Optional[GaConfig]
     mixpanelToken: Optional[str]
