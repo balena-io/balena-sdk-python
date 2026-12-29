@@ -1,4 +1,24 @@
 - commits:
+    - subject: "models/ConfigType: Mark adminUrl as Optional"
+      hash: b138d8113b9de7179d2b3e9eb0204c80e5f15d8f
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+        See: https://balena.fibery.io/Work/Project/3226
+        see: https://balena.fibery.io/Work/Project/3226
+      author: Thodoris Greasidis
+    - subject: "models/ConfigType: Deprecate the adminUrl property"
+      hash: 33069ffe21c228ddb4d0e180691323ee4d6ec96a
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: Thodoris Greasidis
+  version: 17.3.5
+  title: ""
+  date: 2026-12-29T11:30:53.661Z
+- commits:
     - subject: Deprecate device.start_os_update()
       hash: 9eef0d79da97d6910559248fa6667680f52b4ae5
       body: >
